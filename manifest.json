@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:30:46+08:00",
+  "updatedAt": "2026-12-24T15:34:28+08:00",
   "generatedAt": "2026-12-24T15:23:07+08:00",
   "generator": "Scripting推送桥-清单发布器 v1.0.0",
   "items": [
@@ -35,9 +35,9 @@
     {
       "name": "插件中心",
       "kind": "script",
-      "version": "1.0.2",
-      "packageUrl": "https://paste.c-net.org/FinalizePayment",
-      "summary": "手机常驻更新中心：兼容 App Store 正式版本机状态识别；清单地址写入共享存储域，更新后不再丢失；默认使用仓库固定清单，打开自动同步并一键官方导入"
+      "version": "1.0.3",
+      "packageUrl": "https://paste.c-net.org/JumpedOmission",
+      "summary": "手机常驻更新中心：每次打开/返回自动拉取仓库最新清单（绕过 raw 缓存）；清单地址写入共享存储域不丢失；兼容正式版本机状态识别，一键官方导入"
     }
   ]
 }
