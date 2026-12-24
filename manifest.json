@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:18:10+08:00",
-  "generatedAt": "2026-12-24T06:52:38.402Z",
+  "updatedAt": "2026-12-24T15:23:07+08:00",
+  "generatedAt": "2026-12-24T15:23:07+08:00",
   "generator": "Scripting推送桥-清单发布器 v1.0.0",
   "items": [
     {
@@ -10,6 +10,27 @@
       "version": "1.2.3",
       "packageUrl": "https://aka.doubaocdn.com/s/zAUBYUzc1f",
       "summary": "女仆鲸鱼娘 · 日间柔和气泡与背景风格适配"
+    },
+    {
+      "name": "zlib",
+      "kind": "script",
+      "version": "0.1.0",
+      "packageUrl": "https://paste.c-net.org/JudicialCollage",
+      "summary": "Z-Library 下载：搜索 Z-Library 并把电子书下载到本机。"
+    },
+    {
+      "name": "中国电信余额流量",
+      "kind": "script",
+      "version": "1.0.0",
+      "packageUrl": "https://paste.c-net.org/RawleySerum",
+      "summary": "中国电信 / 中国移动话费余额、剩余流量与语音余量桌面小组件，内置 14 种样式。"
+    },
+    {
+      "name": "企业证书倒计时",
+      "kind": "script",
+      "version": "1.0.0",
+      "packageUrl": "https://paste.c-net.org/OutsiderMister",
+      "summary": "企业证书 / 描述文件到期倒计时，支持导入 .mobileprovision/.cer 自动读取到期日或手动录入，附带桌面小组件。"
     },
     {
       "name": "插件中心",
