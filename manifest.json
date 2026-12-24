@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:34:28+08:00",
+  "updatedAt": "2026-12-24T15:48:27+08:00",
   "generatedAt": "2026-12-24T15:23:07+08:00",
   "generator": "Scripting推送桥-清单发布器 v1.0.0",
   "items": [
@@ -9,35 +9,51 @@
       "kind": "script",
       "version": "1.2.3",
       "packageUrl": "https://paste.c-net.org/DonovanOlanov",
-      "summary": "DeepSeek 鲸鱼小站：Token 使用量主指标、余额续航估算与官方设定小鲸鱼（深水小鲸鱼）主题小组件。"
+      "summary": "DeepSeek 鲸鱼小站：Token 使用量主指标、余额续航估算与官方设定小鲸鱼（深水小鲸鱼）主题小组件。",
+      "previews": [
+        "https://paste.c-net.org/BeijingForwards",
+        "https://paste.c-net.org/PacingSorted"
+      ]
     },
     {
       "name": "zlib",
       "kind": "script",
       "version": "0.1.0",
       "packageUrl": "https://paste.c-net.org/JudicialCollage",
-      "summary": "Z-Library 下载：搜索 Z-Library 并把电子书下载到本机。"
+      "summary": "Z-Library 下载：搜索 Z-Library 并把电子书下载到本机。",
+      "previews": [
+        "https://paste.c-net.org/LacedJoyce",
+        "https://paste.c-net.org/DevelopDaybreak"
+      ]
     },
     {
       "name": "中国电信余额流量",
       "kind": "script",
       "version": "1.0.0",
       "packageUrl": "https://paste.c-net.org/RawleySerum",
-      "summary": "中国电信 / 中国移动话费余额、剩余流量与语音余量桌面小组件，内置 14 种样式。"
+      "summary": "中国电信 / 中国移动话费余额、剩余流量与语音余量桌面小组件，内置 14 种样式。",
+      "previews": [
+        "https://paste.c-net.org/RequiresWinston",
+        "https://paste.c-net.org/ZadirReclaim"
+      ]
     },
     {
       "name": "企业证书倒计时",
       "kind": "script",
       "version": "1.0.0",
       "packageUrl": "https://paste.c-net.org/OutsiderMister",
-      "summary": "企业证书 / 描述文件到期倒计时，支持导入 .mobileprovision/.cer 自动读取到期日或手动录入，附带桌面小组件。"
+      "summary": "企业证书 / 描述文件到期倒计时，支持导入 .mobileprovision/.cer 自动读取到期日或手动录入，附带桌面小组件。",
+      "previews": [
+        "https://paste.c-net.org/TurtleEliana",
+        "https://paste.c-net.org/CustardNother"
+      ]
     },
     {
       "name": "插件中心",
       "kind": "script",
-      "version": "1.0.3",
-      "packageUrl": "https://paste.c-net.org/JumpedOmission",
-      "summary": "手机常驻更新中心：每次打开/返回自动拉取仓库最新清单（绕过 raw 缓存）；清单地址写入共享存储域不丢失；兼容正式版本机状态识别，一键官方导入"
+      "version": "1.0.4",
+      "packageUrl": "https://paste.c-net.org/OutlookQuack",
+      "summary": "手机常驻更新中心：新增小组件效果图浏览（缩略图+全屏）；每次打开/返回自动拉取仓库最新清单；清单地址共享存储域不丢失；一键官方导入"
     }
   ]
 }
