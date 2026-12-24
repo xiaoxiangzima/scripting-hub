@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:54:49+08:00",
+  "updatedAt": "2026-12-24T16:00:37+08:00",
   "generatedAt": "2026-12-24T15:23:07+08:00",
   "generator": "Scripting推送桥-清单发布器 v1.0.0",
   "items": [
@@ -18,8 +18,8 @@
     {
       "name": "zlib",
       "kind": "script",
-      "version": "0.1.0",
-      "packageUrl": "https://paste.c-net.org/JudicialCollage",
+      "version": "0.1.1",
+      "packageUrl": "https://paste.c-net.org/JessepImminent",
       "summary": "Z-Library 下载：搜索 Z-Library 并把电子书下载到本机。",
       "previews": [
         "https://paste.c-net.org/LacedJoyce",
@@ -40,8 +40,8 @@
     {
       "name": "企业证书倒计时",
       "kind": "script",
-      "version": "1.0.0",
-      "packageUrl": "https://paste.c-net.org/OutsiderMister",
+      "version": "1.0.1",
+      "packageUrl": "https://paste.c-net.org/MothsPlymouth",
       "summary": "企业证书 / 描述文件到期倒计时，支持导入 .mobileprovision/.cer 自动读取到期日或手动录入，附带桌面小组件。",
       "previews": [
         "https://paste.c-net.org/TurtleEliana",
@@ -51,9 +51,9 @@
     {
       "name": "插件中心",
       "kind": "script",
-      "version": "1.0.6",
-      "packageUrl": "https://paste.c-net.org/EnlistedPolar",
-      "summary": "手机常驻更新中心：新增小组件效果图浏览；清单拉取优先走 GitHub API 实时内容（绕过 raw 缓存，打开即可看到最新清单与效果图）；共享存储域不丢失配置"
+      "version": "1.0.7",
+      "packageUrl": "https://paste.c-net.org/GollyKnock",
+      "summary": "手机常驻更新中心：已安装脚本可一键「预览组件效果」（实时渲染小组件，可切小/中/大）；清单走 GitHub API 实时拉取；共享存储域不丢失配置"
     }
   ]
 }
