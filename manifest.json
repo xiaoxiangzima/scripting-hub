@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:23:07+08:00",
+  "updatedAt": "2026-12-24T15:28:10+08:00",
   "generatedAt": "2026-12-24T15:23:07+08:00",
   "generator": "Scripting推送桥-清单发布器 v1.0.0",
   "items": [
@@ -8,8 +8,8 @@
       "name": "DeepSeek用量",
       "kind": "script",
       "version": "1.2.3",
-      "packageUrl": "https://aka.doubaocdn.com/s/zAUBYUzc1f",
-      "summary": "女仆鲸鱼娘 · 日间柔和气泡与背景风格适配"
+      "packageUrl": "https://paste.c-net.org/DonovanOlanov",
+      "summary": "DeepSeek 鲸鱼小站：Token 使用量主指标、余额续航估算与官方设定小鲸鱼（深水小鲸鱼）主题小组件。"
     },
     {
       "name": "zlib",
