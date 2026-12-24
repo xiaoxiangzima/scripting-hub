@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:48:27+08:00",
+  "updatedAt": "2026-12-24T15:53:21+08:00",
   "generatedAt": "2026-12-24T15:23:07+08:00",
   "generator": "Scripting推送桥-清单发布器 v1.0.0",
   "items": [
@@ -51,9 +51,9 @@
     {
       "name": "插件中心",
       "kind": "script",
-      "version": "1.0.4",
-      "packageUrl": "https://paste.c-net.org/OutlookQuack",
-      "summary": "手机常驻更新中心：新增小组件效果图浏览（缩略图+全屏）；每次打开/返回自动拉取仓库最新清单；清单地址共享存储域不丢失；一键官方导入"
+      "version": "1.0.5",
+      "packageUrl": "https://paste.c-net.org/FingersFarts",
+      "summary": "手机常驻更新中心：新增小组件效果图浏览；修复 GitHub raw 缓存导致拉不到最新清单（优先 /refs/heads/main）；每次打开/返回自动拉取；清单地址共享存储域不丢失"
     }
   ]
 }
