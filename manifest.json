@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24T06:52:38.402Z",
+  "generatedAt": "2026-12-24T06:52:38.402Z",
+  "generator": "Scripting推送桥-清单发布器 v1.0.0",
+  "items": [
+    {
+      "name": "DeepSeek用量",
+      "kind": "script",
+      "version": "1.2.3",
+      "packageUrl": "https://aka.doubaocdn.com/s/zAUBYUzc1f",
+      "summary": "女仆鲸鱼娘 · 日间柔和气泡与背景风格适配"
+    },
+    {
+      "name": "插件中心",
+      "kind": "script",
+      "version": "1.0.0",
+      "packageUrl": "https://aka.doubaocdn.com/s/rnbqguj6gJ",
+      "summary": "手机常驻更新中心：拉取云端清单区分新插件与新版，一键官方导入脚本或技能"
+    }
+  ]
+}
