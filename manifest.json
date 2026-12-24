@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T06:52:38.402Z",
+  "updatedAt": "2026-12-24T15:18:10+08:00",
   "generatedAt": "2026-12-24T06:52:38.402Z",
   "generator": "Scripting推送桥-清单发布器 v1.0.0",
   "items": [
@@ -14,9 +14,9 @@
     {
       "name": "插件中心",
       "kind": "script",
-      "version": "1.0.0",
-      "packageUrl": "https://aka.doubaocdn.com/s/rnbqguj6gJ",
-      "summary": "手机常驻更新中心：拉取云端清单区分新插件与新版，一键官方导入脚本或技能"
+      "version": "1.0.1",
+      "packageUrl": "https://aka.doubaocdn.com/s/0DKVHH1ihs",
+      "summary": "手机常驻更新中心：兼容 App Store 正式版本机状态识别，打开自动同步清单，一键官方导入"
     }
   ]
 }
